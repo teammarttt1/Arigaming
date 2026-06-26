@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARI Gaming | Link in Bio</title>
+    <style>
+        /* ستایلی بنەڕەتی - ڕەنگی گەیمینگی ناوازە و ئەکادیمی */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: radial-gradient(circle at top, #1a1235 0%, #0d081f 100%);
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* سندوقی سەرەکی بە شێوازی شوشەیی درەوشاوە */
+        .container {
+            text-align: center;
+            max-width: 440px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 40px 20px;
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+        }
+
+        /* لۆگۆی فەرمی بازنەیی بە لێواری درەوشاوە */
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 3px solid #8b5cf6;
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.6);
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        /* ناوی براند و وەسف */
+        h1 {
+            font-size: 26px;
+            margin: 10px 0 5px 0;
+            font-weight: 800;
+            background: linear-gradient(45deg, #00f2fe, #4facfe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            font-size: 14px;
+            color: #b4b0c4;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        /* ئاگاداری گەیاندن */
+        .shipping-badge {
+            display: inline-block;
+            background: linear-gradient(90deg, rgba(234, 179, 8, 0.2), rgba(234, 179, 8, 0.05));
+            color: #facc15;
+            border: 1px solid rgba(234, 179, 8, 0.3);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+
+        /* ناونیشانی بەشەکان */
+        .section-title {
+            font-size: 12px;
+            color: #8b5cf6;
+            text-align: right;
+            margin: 25px 10px 10px 0;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        /* ستایلی دوگمەکان لەگەڵ ئایکۆن */
+        .bio-link-card {
+            display: flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.05);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 15px;
+            margin-bottom: 14px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* جوڵە کاتێک پەنجە یان ماوس بەردەکەوێت */
+        .bio-link-card:hover {
+            transform: scale(1.02);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.4);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+        }
+
+        /* سندوقی ئایکۆنەکان */
+        .brand-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 15px;
+            flex-shrink: 0;
+        }
+
+        .brand-icon svg {
+            width: 22px;
+            height: 22px;
+        }
+
+        .link-text {
+            font-weight: 600;
+            font-size: 14px;
+            text-align: right;
+        }
+
+        /* ڕەنگی فەرمی ئایکۆنەکان */
+        .instagram-bg { background: rgba(225, 48, 108, 0.2); fill: #e1306c; }
+        .tiktok-bg { background: rgba(0, 0, 0, 0.4); fill: #00f2fe; border: 1px solid rgba(255,255,255,0.1); }
+        .snapchat-bg { background: rgba(255, fc, 0, 0.15); fill: #fffc00; }
+        .facebook-bg { background: rgba(24, 119, 242, 0.2); fill: #1877f2; }
+        .maps-bg { background: rgba(52, 168, 83, 0.2); fill: #ea4335; }
+
+        /* دوگمەی سەرەکی تەلەفۆن */
+        .phone-btn {
+            background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+            border: none;
+            justify-content: center;
+            font-weight: 700;
+            padding: 16px;
+            box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+        }
+        .phone-btn:hover {
+            box-shadow: 0 6px 20px rgba(139, 92, 246, 0.5);
+            background: linear-gradient(135deg, #a78bfa 0%, #818cf8 100%);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://scontent.febl5-2.fna.fbcdn.net/v/t39.30808-6/374766298_349736057380722_3737247322215887013_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1286x1286&ctp=s1286x1286&_nc_cat=102&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=WO5HfYKRZvsQ7kNvwExCxjH&_nc_oc=AdpzPr3G7PEdZpqC_bkdKFzrPC8khUqklmIie630YTL6qGW8xoRNbOAOJgZOsWsEn9k&_nc_zt=23&_nc_ht=scontent.febl5-2.fna&_nc_gid=PG4qBrunQaTOq9EM-V4SXD4w&_nc_ss=7b289&oh=00_Af_tDwannIXr8JghOH0Hl-WDKma0leZBXV6uvscK5Vf6uQ&oe=6A44AE99" alt="ARI Gaming" class="profile-img">
+
+        <h1>ئاری گەیمینگ | ARI Gaming</h1>
+        <p class="tagline">گەورەترین و کوالێترین براندی یاری لەهەموو عێراق</p>
+
+        <div class="shipping-badge">🚚 گەیاندن هەیە بۆ تەواوی کوردستان</div>
+
+        <div class="section-title">تۆڕە کۆمەڵایەتییەکان:</div>
+
+        <a href="https://www.instagram.com/arigaming_erbil?igsh=aW4za2FrN2k3YXNt" target="_blank" class="bio-link-card">
+            <div class="brand-icon instagram-bg">
+                <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-1.49-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </div>
+            <div class="link-text">📸 پەیجی فەرمی ئینستاگرام</div>
+        </a>
+
+        <a href="https://www.tiktok.com/@arikhalil14?_r=1&_t=ZS-97XmImW9Pxl" target="_blank" class="bio-link-card">
+            <div class="brand-icon tiktok-bg">
+                <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.03 1.6 4.19 1.13 1.33 2.74 2.19 4.45 2.44v3.82c-1.74-.06-3.43-.64-4.85-1.67-.34-.25-.66-.53-.96-.84v6.8c.03 2.47-1.12 4.88-3.13 6.32-2.11 1.56-4.97 2-7.51 1.16-2.58-.83-4.66-2.93-5.45-5.52-.84-2.73-.25-5.83 1.59-8.05 1.76-2.13 4.48-3.27 7.21-3.04v3.91c-1.4-.23-2.88.24-3.86 1.27-.99 1.01-1.33 2.53-.9 3.9.41 1.35 1.59 2.37 2.99 2.59 1.52.27 3.12-.41 3.75-1.83.27-.56.38-1.18.36-1.81V.02z"/></svg>
+            </div>
+            <div class="link-text">🎵 ڤیدیۆ و ترێلەرەکان لە تیکتۆک</div>
+        </a>
+
+        <a href="https://www.snapchat.com/add/arikhalil14?share_id=hb-gbr7Ka9o&locale=ar-EG" target="_blank" class="bio-link-card">
+            <div class="brand-icon snapchat-bg">
+                <svg viewBox="0 0 24 24"><path d="M12 0c-4.7 0-7.86 3.14-7.86 6.84 0 1.22.42 2.44 1.14 3.15-.36.43-.8 1.01-.8 1.83 0 .7.33 1.17.84 1.45-.19.67-.4 1.64.07 2.27.42.56 1.43.27 2.13.11.83 1.64 2.53 2.82 4.48 2.82 1.95 0 3.65-1.18 4.48-2.82.7.16 1.71.45 2.13-.11.47-.63.26-1.6.07-2.27.51-.28.84-.75.84-1.45 0-.82-.44-1.4-.8-1.83.72-.71 1.14-1.93 1.14-3.15C19.86 3.14 16.7 0 12 0z"/></svg>
+            </div>
+            <div class="link-text">👻 چالاکییەکانمان لە سناپچات</div>
+        </a>
+
+        <a href="https://www.facebook.com/share/1DHDXK8v2e/" target="_blank" class="bio-link-card">
+            <div class="brand-icon facebook-bg">
+                <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </div>
+            <div class="link-text">📘 لاپەڕەی فەرمی فەیسبووک</div>
+        </a>
+
+        <div class="section-title">ناونیشانی لقەکان (Google Maps):</div>
+
+        <a href="https://maps.app.goo.gl/8y9sacBg7Uquj7L88" target="_blank" class="bio-link-card">
+            <div class="brand-icon maps-bg">
+                <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div class="link-text">📍 لقی هەولێر - نەخشەی گووگڵ</div>
+        </a>
+
+        <a href="https://maps.app.goo.gl/B4vzs1kBNRa6wGeo7" target="_blank" class="bio-link-card">
+            <div class="brand-icon maps-bg">
+                <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div class="link-text">📍 لقی دهۆک - نەخشەی گووگڵ</div>
+        </a>
+
+        <div class="section-title">پەیوەندی و داواکاری خێرا:</div>
+
+        <a href="tel:+9647502885008" class="bio-link-card phone-btn">
+            📞 پەیوەندی بکە: 07502885008
+        </a>
+    </div>
+
+</body>
+</html>
